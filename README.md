@@ -1,7 +1,5 @@
 # BagaCAD documentation
 
-Short English documentation for BagaCAD 0.22 Alpha. MkDocs + Read the Docs theme, published with GitHub Pages.
-
 Site: https://antbaga.github.io/BagaCAD_Documentation/
 
 ## Edit locally
